@@ -1,0 +1,1 @@
+All responses are of the type `application/json`
