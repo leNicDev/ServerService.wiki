@@ -23,3 +23,10 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** Returns the current MOTD of the server with Minecraft color codes (§).  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Permission:** stats.playercount.stats.motd.minecraft  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Example Response:** `{ "motd": "§cHello §eWorld" }`
+
+---
+
+`GET /cmd/execute/console`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Description:** Executes a command using the ConsoleSender.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Permission:** cmd.execute.console  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Example Response:** `{ "success": true }` or `{ "success": false }`
